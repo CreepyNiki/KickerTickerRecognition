@@ -21,11 +21,13 @@ Arbeitsschritte:
 5. Auswertung der Ergebnisse
 
 ## Korpus
-Anfrage gestellt an [Fussballlinguistik.de](https://fussballlinguistik.de/korpora/korpusdokumentation/)
--> Umfang: 5325 Liveticker und 5329 Spielberichte aus den Bundesligasaisons der Männer und Frauen 2006–2023 von kicker.de
--> 86.683 Types und 11.661.402 Tokens
+Vielen Dank an [Fussballlinguistik.de](https://fussballlinguistik.de/korpora/korpusdokumentation/) für die Bereitstellung der Korpora!
 
-Alternativ eigenes Scrapping Script bauen und von jeder Zeitspanne ca. 100-200 Tickereinträge extrahieren.
+Meier-Vieracker, Simon (Hg.) (2021): Korpora zur Fußballlinguistik (Release 2021-09), Professur für Angewandte Linguistik, TU Dresden, www.fussballlinguistik.de/korpora.
+
+-> Umfang: 5325 Liveticker und 5329 Spielberichte aus den Bundesligasaisons der Männer und Frauen 2006–2023 von kicker.de
+
+-> 86.683 Types und 11.661.402 Tokens
 
 ## VerwendeteModelle
 - [gpt-oss-20b-GGUF Q4_K_M](https://huggingface.co/unsloth/gpt-oss-20b-GGUF)
