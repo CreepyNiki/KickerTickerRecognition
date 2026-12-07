@@ -3,9 +3,9 @@
 Erstellt mit Python 3.15
 
 ## Projektbeschreibung
-Dieses Projekt im Rahmen des Seminars [Closed vs. Open LLMs: Status quo](https://lehre.idh.uni-koeln.de/lehrveranstaltungen/wintersemester-2026-2027/openllms-2026/) untersucht, inwiefern offene Modelle in der Lage sind Fussballtickersnippets zeitlichen einzuordnen. 
+Dieses Projekt im Rahmen des Seminars [Closed vs. Open LLMs: Status quo](https://lehre.idh.uni-koeln.de/lehrveranstaltungen/wintersemester-2026-2027/openllms-2026/) untersucht, inwiefern offene Modelle in der Lage sind Fussballtickersnippets einzuordnen. 
 
-Konkret wird analysiert, ob LLMs anhand eines Fussball Ticker-Snippets von der Webseite [kicker.de](kicker.de) treffsicher bestimmen können, aus welcher historischen Epoche (Saison-Block) das Spiel stammt. 
+Konkret wird analysiert, ob LLMs anhand eines Fussball Ticker-Snippets von der Webseite [kicker.de](kicker.de) treffsicher bestimmen können, aus welcher historischen Epoche (Saison-Block) das Spiel stammt und darüber hinaus weitere Match- und Spieltagsmerkmale (**Jahr, MOTM, Tabellenstand, xGoals, Ballbesitz**) vorhersagen können.
 
 ---
 
@@ -29,6 +29,8 @@ Meier-Vieracker, Simon (Hg.) (2021): Korpora zur Fußballlinguistik (Release 202
 
 -> 86.683 Types und 11.661.402 Tokens
 
+Zusätzlich werden Daten manuell von der Seite gescraped und als JSON-Datei gespeichert. Dafür habe ich die bestehenden Skripte des [Livetext Projekts](https://github.com/fussballlinguist/livetext) überarbeitet.
+
 ## VerwendeteModelle
 - [gpt-oss-20b-GGUF Q4_K_M](https://huggingface.co/unsloth/gpt-oss-20b-GGUF)
 - [Qwen3.8-27B-GGUF UD-IQ3_S](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF)
@@ -49,6 +51,6 @@ Konkrete Prompts folgen...
 
 
 ### Bewertungskriterien
- Verschiedene Klassen mit jeweils unterschiedlichen Zeitspannen.
+Prediction: **Jahr, MOTM, Tabellenstand, xGoals, Ballbesitz**.
 
- Einteilung gröber oder feiner je nachdem, wie gut die offenen Modelle predicten können.
+Einteilung gröber oder feiner je nachdem, wie gut die offenen Modelle predicten können. Nach Testläufen werden die Kategorien vorher festgelegt und anschließend nicht mehr verändert.
