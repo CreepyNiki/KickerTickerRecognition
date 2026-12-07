@@ -1,5 +1,7 @@
 # KickerTickerRecognition
 
+Projekt von Niklas Halft im Rahmen des Seminar "Closed vs. Open LLMs: Status quo"
+
 Erstellt mit Python 3.15
 
 ## Projektbeschreibung
